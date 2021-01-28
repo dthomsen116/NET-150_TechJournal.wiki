@@ -27,6 +27,22 @@
 
 ## Part Two
 
+**tracert**
+
+1.Two hops
+
+2.![image](https://user-images.githubusercontent.com/71229951/106170186-393c3800-615e-11eb-8ec6-954124b456c2.png)
+
+3.youtube-ui.l.google.com
+
+4.![image](https://user-images.githubusercontent.com/71229951/106171377-77862700-615f-11eb-872f-4843c3e115a3.png)
+
+
+
+
+
+
+
 
 **Summary**
 
