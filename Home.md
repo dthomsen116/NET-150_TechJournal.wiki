@@ -46,8 +46,21 @@
 
 ## Additional Questions
 
+**One Sentence Summary**
+In this lab, we explored the basic commands in the command prompt and used them to find different IPs and information.
+
+**Important Commands**
+
+*ipconfig
+
+*ping
+
+*tracert
+
+*nslookup
 
 **What information does each command provide?**
+
 ipconfig- shows detailed information about the computer's IP address as well as other network information.
 
 ping-will automatically ping the chosen host until it is stopped
