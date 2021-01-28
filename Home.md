@@ -20,6 +20,8 @@
 
 1.![Ping](https://user-images.githubusercontent.com/71229951/106168903-c9797d80-615c-11eb-937b-a7d4cc5a1d77.png)
 
+2.![image](https://user-images.githubusercontent.com/71229951/106169209-1f4e2580-615d-11eb-88c4-aabb4e0c6450.png)
+
 
 
 **Summary**
