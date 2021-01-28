@@ -48,14 +48,27 @@
 
 
 **What information does each command provide?**
- 
+ipconfig- shows detailed information about the computer's IP address as well as other network information.
+
+ping-will automatically ping the chosen host until it is stopped
+
+tracert-shows the route traveled from computer to the host
+
+nslookup-gives information about a specified host
 
 
 **How do you use each one?**
+ipconfig- _ipconfig_ or _ipconfig /all_
+
+ping- _ping_ or _ping **host**_
+
+tracert-_tracert **host**_
+
+nslookup- _nslookup_ then _>domain_
 
 
 
 **Document how you open a command prompt on Windows.**
-
+Type CMD in the Windows search bar and hit enter.
 
 
