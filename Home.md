@@ -2,7 +2,9 @@
 
 ***
 
-## Part One: ipconfig
+## Part One 
+
+**ipconfig**
 
 1.IPv4 Address. . . . . . . . . . . : 192.168.1.181
 
@@ -22,6 +24,8 @@
 
 2.![image](https://user-images.githubusercontent.com/71229951/106169209-1f4e2580-615d-11eb-88c4-aabb4e0c6450.png)
 
+
+## Part Two
 
 
 **Summary**
