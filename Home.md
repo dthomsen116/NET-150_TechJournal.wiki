@@ -18,7 +18,8 @@
 
 **ping**
 
-1.
+1.![Ping](https://user-images.githubusercontent.com/71229951/106168903-c9797d80-615c-11eb-937b-a7d4cc5a1d77.png)
+
 
 
 **Summary**
