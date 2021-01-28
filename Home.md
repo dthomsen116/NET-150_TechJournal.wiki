@@ -34,28 +34,28 @@
 2.![image](https://user-images.githubusercontent.com/71229951/106170186-393c3800-615e-11eb-8ec6-954124b456c2.png)
 
 3.youtube-ui.l.google.com
+> 12 IP adresses
 
 4.![image](https://user-images.githubusercontent.com/71229951/106171377-77862700-615f-11eb-872f-4843c3e115a3.png)
 
+5.www.champlain.edu
+> One IP Address
+
+6.![image](https://user-images.githubusercontent.com/71229951/106172351-bc5e8d80-6160-11eb-93a0-eb03b494767a.png)
+
+
+## Additional Questions
+
+
+**What information does each command provide?**
+ 
+
+
+**How do you use each one?**
 
 
 
+**Document how you open a command prompt on Windows.**
 
-
-
-
-**Summary**
-
-
-
-**Commands found useful**
-
-
-
-**Problems**
-
-
-
-**Additional Questions**
 
 
