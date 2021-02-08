@@ -24,14 +24,14 @@
 
 ## tracert
 
-* traces the route of a packet and shows where/when they go.
+* Traces the route of a packet and shows where/when they go.
 
 * "tracert _Domain_" or "tracert  _IP-Address_"
 
 
 ## nslookup
 
-* finds the IP of whatever domain is put after the command
+* Finds the IP of whatever domain is put after the command
 
 * "nslookup _Domain_"
 
