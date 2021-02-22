@@ -1,14 +1,16 @@
 # Lab 3-1: ARP Obesrvation
 
+## Summary
 
-## Common Responses
+In this lab, we observed how arp packets are sent around the network and how they are traced using wireshark.
+
+## Questions
 
 > * How to open an Admin Command Prompt:
 
 * Search "cmd" in the windows search bar
 
 * Right-Click Command Prompt and click "Run as Administrator"
-
 
 > * How to clear the ARP cache:
 
@@ -18,42 +20,67 @@
 
 * After clearing the ARP cache, in Wireshark, type "arp" in the filter bar.
 
+
 # Lab 3-2:Observing ARP In Packet Tracer
 
+## Summary
 
-## Common Responses
+In this lab, we learned more about setting up a switch system as well as figuring out how to look at the MAC Address tables and Pings across computers.
 
-* This was an introduction to Packet Tracer and it showed how to set up a workstation and connect it to other devices.
+## Questions
 
-* ping
+> * How do you assign IP addresses and subnet masks to PCs in Packet Tracer?
 
-* I had some difficulty in the beginning mostly due to being overwhelmed by the mass number of things on my screen but was soon able to figure it out.
+* First set up a PC then click on it to bring up the menu
 
-## 
+* Go to the Config tab
 
-* Go to the End Device category, click PC, and place it on the main screen.
+* Click on "FastEthernet0" and type in an IPv4 and Subnet Mask
 
-* Select Copper Straight Through cable (or another working wire) and click the PC then whatever you want to connect it to. 
+> * How do you enter admin mode on the CLI in Packet Tracer?
 
-* By clicking on one of the PC's and clicking on the desktop tab then clicking Command Prompt.
+* Click on the switch and go back into the settings of the switch
 
+* Select CLI and enter the prompt
+
+* type "enable" and it will be put into admin mode.
+
+> * How can you view the MAC address table from the CLI in Packet Tracer?
+
+* After the switch is put into admin mode, type "show mac-address-table"
 
 # Lab 4-1: Simple Routing Lab
 
+## Summary
 
-## Common Responses
+In this lab, we had to set up a network and observe an ARP request in real-time and follow it through the network.
 
-* This was an introduction to Wireshark and showed the basic functions as well as finding and searching through specific packets.
+## Questions
 
-* N/A
+> * How do you set the gateway address on a workstation in Packet Tracer?
 
-* This was a relatively easy lab having used Wireshark before so I did not have many issues.
+* Click on a PC and go into the settings
 
-##
+* Go to the Config tab and click "Settings"
 
-* After clicking on a line in Wireshark you are able to search for further info about it and can find the ethernet interface.
+* Type in a gateway address
 
-* Ping packets are classified as ICMP packets and they are able to be filtered in Wireshark
+> * How do you set the IP and subnet mask on different interfaces of a multilayer switch?
 
-* By clicking the ping packets and looking through either the request or response IP's details.
+* Click on the Switch and enter the settings
 
+* Go to the config tab
+
+* Click on each FE you want to edit and type in an IP and a Subnet Mask
+
+> * How do you enter simulation mode in Packet Tracer?
+
+* Click the simulation button on the bottom right of the window
+
+> * How do you set which types of packets you want to see in Simulation Mode?
+
+* Enter the simulation mode
+
+* Click on Edit Filters
+
+* Check off the ones that are supposed to be observed
