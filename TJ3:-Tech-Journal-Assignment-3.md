@@ -17,6 +17,8 @@ In this lab, we learned how to translate IPs into binary as well as how to use s
 
 * The network ID is the first three octets of the whole IP address
 
+* The host ID is the final octet of the IP address
+
 > * How do you create a subnet ID within an IP address?
 
 * 
