@@ -24,7 +24,7 @@ First go to the config mode on a packet tracer pc then type "router rip" then ty
 
 > * What networks should a RIP-enabled router advertise?
 
-
+They advertise the next hop in the path.
 
 > * What command do you use to advertise a network?
 
